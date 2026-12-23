@@ -173,8 +173,8 @@ p_curves <- ggplot(curve_df, aes(x = conc_plot, y = mean_val, color = metric, gr
 
 print(p_curves)
 ```
+![Cell Viability vs. Antiviral Inhibition Dose-Response](antiviral_viability_analysis-1.png)
 
-![](antiviral_viability_analysis_files/figure-gfm/antiviral_viability_analysis-1.png)<!-- -->
 
 ``` r
 # ------------------------------------------------------------------------------
