@@ -258,8 +258,8 @@ p_time <- ggplot(ts_plot_df, aes(x = time, y = mean_resp, color = treatment, gro
 
 print(p_time)
 ```
+![Time-of-Addition / Time-Course Response](antiviral_viability_analysis-2.png)
 
-![](antiviral_viability_analysis_files/figure-gfm/antiviral_viability_analysis-2.png)<!-- -->
 
 ## 5. 預期輸出
 
